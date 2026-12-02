@@ -9,6 +9,7 @@ const CONFIG = {
         "cordaogym.jpeg",
         "myrielenovo.jpeg",
         "motopecassinai.jpeg",
+        "conjuntomarrom.jpeg",
         "marycake.jpeg",
         "massoterapia.jpeg",
         "autoescolasd.jpeg",
