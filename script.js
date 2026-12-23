@@ -7,6 +7,7 @@ const CONFIG = {
     // MODIFIQUE AQUI! Anúncios centrais: imagens ou vídeos
     anuncios:[     
         "cordaogym.jpeg",
+        "gymconectaregulamentos.png",
         "gymconectaartes.png",
         "gymconectafidelidade.png",
         "gymconectafunciona.png",
