@@ -9,7 +9,6 @@ const CONFIG = {
         "cordaogym.jpeg",
         "gymconectafunciona.png",
         "gymconectainstagram.png",
-        "gymconectapagamentofidelidade.png",
         "gymconectaquempode.png",
         "planosgymconecta.jpeg",
         "myrielenovo.jpeg",
