@@ -8,6 +8,7 @@ const CONFIG = {
     anuncios:[     
         "cordaogym.jpeg",
         "gymconectafidelidade.png",
+        "gymconectacriacaoatualizacao.png",
         "gymconectafunciona.png",
         "gymconectainstagram.png",
         "gymconectaquempode.png",
